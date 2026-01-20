@@ -1,0 +1,19 @@
+{
+    "2026-01-20": {
+        "foods": [
+            {
+                "food": "roti",
+                "calories": 500.0,
+                "protein": 30.0,
+                "carbs": 300.0,
+                "fat": 3.0
+            }
+        ],
+        "totals": {
+            "calories": 500.0,
+            "protein": 30.0,
+            "carbs": 300.0,
+            "fat": 3.0
+        }
+    }
+}
